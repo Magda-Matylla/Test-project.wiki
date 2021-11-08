@@ -1,3 +1,5 @@
+![Bird](https://github.com/Magda-Matylla/Test-project/blob/main/rufous-5111260_640.jpg)
+
 # How to use Google Drive 
 ## Add a document
 1. Step 1: 
